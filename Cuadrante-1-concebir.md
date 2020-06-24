@@ -3,3 +3,6 @@ Houralf
 
 ## Diagrama de espina de pescado
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/Diagrama%20de%20pescado.png)
+
+## Situación problema
+Al momento de llevar los registros de las horas realizadas por cada estudiante se presentan inconvenientes. El método existente para hacer dichos registros resulta obsoleto ya que presenta muchos inconvenientes y por esto es que se deben cambiar los procesos y hacerlos más seguros para que no se pierda ningún registro.
