@@ -6,3 +6,12 @@ Houralf
 
 ## Situación problema
 Al momento de llevar los registros de las horas realizadas por cada estudiante se presentan inconvenientes. El método existente para hacer dichos registros resulta obsoleto ya que presenta muchos inconvenientes y por esto es que se deben cambiar los procesos y hacerlos más seguros para que no se pierda ningún registro.
+
+## Identificación de los interesados
+Personas que usarán el sistema: docentes (administrador del sistema)
+Personas interesadas: otros colegios
+Entidades: la institución
+
+## Descripción de los interesados
+
+
