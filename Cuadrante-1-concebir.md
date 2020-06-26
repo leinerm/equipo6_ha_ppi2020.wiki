@@ -13,5 +13,6 @@ Personas interesadas: otros colegios
 Entidades: la institución
 
 ## Descripción de los interesados
+![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/descripciondeinteresados.png)
 
 
