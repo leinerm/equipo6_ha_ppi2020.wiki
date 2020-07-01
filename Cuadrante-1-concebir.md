@@ -9,7 +9,7 @@ Al momento de llevar los registros de las horas de alfabetización realizadas po
 
 ## Identificación de los interesados
 Personas que usarán el sistema: docentes (administrador del sistema)
-Personas interesadas: otros colegios
+Personas interesadas: otros colegios y estudiantes 
 Entidades: la institución
 
 ## Descripción de los interesados
