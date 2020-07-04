@@ -14,6 +14,9 @@ Entidades: la institución
 
 ## Descripción de los interesados
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/Descripcion%20interesado%20estudiante%20.png)
+
+## Validaciones con 5 usuarios 
+![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/validaciones.png) 
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/descripcion%20interesado%20docente%20.png)
 
 ## Tablero de visión
