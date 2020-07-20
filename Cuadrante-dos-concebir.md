@@ -19,3 +19,26 @@ Para: escoger la que me guste mas
 5. Como: docente encargado
 Quiero: Visualizar proceso de todos los estudiantes
 Para: ser más eficiente a la hora de mostrar los registros
+
+## Criterios de aceptación
+
+1.  -visualizar mi perfil
+    -ver horas realizadas en color verde
+    -ver horas que me faltan en color rojo?
+    -ver horas restantes en azul.
+
+2.  -Entrar a mi perfil
+    -visualizar horas en color verde que son las realizadas
+
+3.  -Ingresar a mi cuenta 
+    -visualizar horas en color azul ya que son las que te faltarían.
+
+
+4.  -Ingresar a espacios
+    -espacios disponibles en color verdes
+    -espacios no disponibles en rojo 
+
+5.  -Ingresar a proceso.
+    -el proceso estará en orden del alfabeto
+
+ 
