@@ -38,7 +38,9 @@ Para: ser más eficiente a la hora de mostrar los registros
     -espacios disponibles en color verdes
     -espacios no disponibles en rojo 
 
-5.  -Ingresar a proceso.
+5.  -Ingresar a proceso
     -el proceso estará en orden del alfabeto
+
+
 
  
