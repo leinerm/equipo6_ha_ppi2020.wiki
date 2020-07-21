@@ -44,3 +44,4 @@ Para: ser más eficiente a la hora de mostrar los registros
 
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuario%20%20(1).png)
  
+![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuario%20.png)
