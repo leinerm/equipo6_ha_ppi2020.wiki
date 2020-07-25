@@ -43,3 +43,6 @@ Para: ser más eficiente a la hora de mostrar los registros
 
 ## Mapa de historias de usuario  
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/Mapa%20de%20historias%20de%20usuario%20.png)
+
+## Prototipo de baja fidelidad
+[Houralf](https://marvelapp.com/prototype/245ieh46)
