@@ -48,4 +48,4 @@ Para: ser más eficiente a la hora de mostrar los registros
 [Houralf](https://marvelapp.com/prototype/245ieh46)
 
 ## Validaciones con 5 usuarios 
-![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/Sin%20t%C3%ADtulo.png)
+![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/validaciones2.png)
