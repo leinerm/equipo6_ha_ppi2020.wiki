@@ -21,6 +21,5 @@ Entidades: la institución
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/tablerodevision.png) 
 
 ## Validaciones con 5 usuarios 
-![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/validaciones.png)
-
+![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/validaciones.1.png)
 
