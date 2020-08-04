@@ -10,5 +10,5 @@
 ## Validaciones con 5 usuarios 
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/validaciones.2.png)
 
-## Cuadro de objetos aplicando la metodología
+## Cuadro de objetos aplicando la metodología OOUX
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/9..png) 
