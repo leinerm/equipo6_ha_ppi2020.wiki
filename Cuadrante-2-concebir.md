@@ -15,3 +15,6 @@
 
 ## Flujo de tareas por funcionalidades 
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/1.png)
+
+## Prototipo de alta fidelidad 
+[Houralf](https://marvelapp.com/prototype/245ieh46)
