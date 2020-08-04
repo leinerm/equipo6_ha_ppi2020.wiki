@@ -12,3 +12,6 @@
 
 ## Cuadro de objetos aplicando la metodología OOUX
 ![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/9..png) 
+
+## Flujo de tareas por funcionalidades 
+![](https://github.com/leinerm/equipo6_ha_ppi2020/blob/master/1.png)
